@@ -1,2 +1,3 @@
 # hello-world
 This repository is for practicing the GitHub Flow
+The year was 2026 and the lab was group 27. Krish and Mbiri from two different countries conquering the BIT world. We won't mention the age difference as it is too wide...
